@@ -25,7 +25,7 @@
 
 <!-- बटन 1 -->
 <div align="center">
-  <a href="https://share.google/jw6jLoVW6l1wm4dPO">
+  <a href="https://share.google/0e4WEtkLQzU21si6u">
     <img src="https://img.shields.io/badge/DOWNLOAD-00695C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00695C" alt="Download" />
   </a>
 </div>
@@ -205,7 +205,7 @@
 
 <!-- बटन 2 -->
 <div align="center">
-  <a href="https://share.google/jw6jLoVW6l1wm4dPO">
+  <a href="https://share.google/0e4WEtkLQzU21si6u">
     <img src="https://img.shields.io/badge/DOWNLOAD-00695C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00695C" alt="Download" />
   </a>
 </div>
@@ -324,7 +324,7 @@ Office 2013–2026 आ Microsoft 365।
 
 <!-- बटन 3 -->
 <div align="center">
-  <a href="https://share.google/jw6jLoVW6l1wm4dPO">
+  <a href="https://share.google/0e4WEtkLQzU21si6u">
     <img src="https://img.shields.io/badge/DOWNLOAD-00695C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00695C" alt="Download" />
   </a>
 </div>
